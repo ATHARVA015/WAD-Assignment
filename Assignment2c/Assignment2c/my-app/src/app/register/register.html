@@ -1,0 +1,40 @@
+<div class="card">
+  <h2>Register</h2>
+
+  <div>
+    <input type="text" placeholder="Name" [(ngModel)]="user.name" />
+    <span class="error" *ngIf="errors.name">{{ errors.name }}</span>
+  </div>
+
+  <div>
+    <input type="email" placeholder="Email" [(ngModel)]="user.email" />
+    <span class="error" *ngIf="errors.email">{{ errors.email }}</span>
+  </div>
+
+  <div>
+    <input type="password" placeholder="Password" [(ngModel)]="user.password" />
+    <span class="error" *ngIf="errors.password">{{ errors.password }}</span>
+  </div>
+
+  <div>
+    <input type="date" placeholder="Date of Birth" [(ngModel)]="user.dob" />
+    <span class="error" *ngIf="errors.dob">{{ errors.dob }}</span>
+  </div>
+
+  <div>
+    <input type="text" placeholder="Class" [(ngModel)]="user.class" />
+    <span class="error" *ngIf="errors.class">{{ errors.class }}</span>
+  </div>
+
+  <div>
+    <input type="text" placeholder="Roll No" [(ngModel)]="user.rollNo" />
+    <span class="error" *ngIf="errors.rollNo">{{ errors.rollNo }}</span>
+  </div>
+
+  <button (click)="register()">Register</button>
+
+  <p class="center-text">
+    Already have an account?
+    <a routerLink="/">Login</a>
+  </p>
+</div>

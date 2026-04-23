@@ -1,0 +1,12 @@
+<div class="card">
+  <h2>User Profile</h2>
+
+  <p><strong>Name:</strong> {{ user?.name }}</p>
+  <p><strong>Email:</strong> {{ user?.email }}</p>
+  <p><strong>Password:</strong> {{ user?.password }}</p>
+  <p><strong>Date of Birth:</strong> {{ user?.dob }}</p>
+  <p><strong>Class:</strong> {{ user?.class }}</p>
+  <p><strong>Roll No:</strong> {{ user?.rollNo }}</p>
+
+  <button (click)="logout()">Logout</button>
+</div>
